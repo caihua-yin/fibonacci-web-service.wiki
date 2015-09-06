@@ -1,5 +1,6 @@
 # Architecture
 The overall architecture and work flow of Fibonacci Web Service is illustrated by the graph below:
+
 ![](https://github.com/caihua-yin/fibonacci-web-service/blob/master/doc/Architecture.png)
 
 The component and work flow is described as follows:
