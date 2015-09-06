@@ -94,7 +94,7 @@ Ran 2 tests in 0.001s
 OK
 ```
 ## Functional Test
-Functional test is to the functionality of the Fibonacci web service by sending various requests and verify corresponding response. The tests/functional_test.py script automates some normal cases as follows:
+Functional test is to test the functionality of the Fibonacci web service by sending various requests and verify corresponding response. The tests/functional_test.py script automates some normal cases as follows:
 ```
 ./functional_test.py
 Host: localhost, Port: 8888
