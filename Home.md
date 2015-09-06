@@ -138,6 +138,7 @@ Although the Fibonacci web service is simple, the architecture of this project i
 - For any new kind of request requirement, it can be simply fulfilled by implementing new RequestHandler like FibonacciHandler, and add corresponding URI mapping. (Of course the name fibonacci_web_service.py may needs be updated to reflect its extended scope)
 - For any new kind of library, it can be added under lib/, by following the example of lib/fibonacci.py
 - The unit test and functional test is also simply for extend for new library and RequestHandler.
+
 # Scalability
 If the request load is too high that exceeds a single node deployment’s capability. The Fibonacci web service can be simply and linearly scaled by deploying more server nodes, with some kind of load balancer (e.g. DNS) in front of them. 
 Currently the cache for FibonacciHandler is very small so each scaled node deployment can maintenance their cache copy. For future added RequestHandler which need large cache and complex cache mechanism, some 3rd party cache mechanism like memcached/redis can be leveraged. 
