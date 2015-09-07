@@ -143,3 +143,6 @@ Although the Fibonacci web service is simple, the architecture of this project i
 If the request load is too high that exceeds a single node deployment’s capability. The Fibonacci web service can be simply and linearly scaled by deploying more server nodes, with some kind of load balancer (e.g. DNS) in front of them. 
 
 Currently the cache for FibonacciHandler is very small so each scaled node deployment can maintenance their cache copy. For future added RequestHandler which need large cache and complex cache mechanism, some 3rd party cache mechanism like memcached/redis can be leveraged. 
+
+#Further Work
+To deploy the Fibonacci web service to a production server, we need a service init script to make it run as daemon, and control the service start/stop operation. And logging mechanism need also be added with log rotation enabled. This part of work is not included in this repository.
